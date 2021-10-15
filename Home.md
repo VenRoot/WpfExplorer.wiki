@@ -1,3 +1,3 @@
 Willkommen zum WpfExplorer Wiki!
 
-Hier se
+Hier werden die Funktionen und Features vom WpfExplorer beschrieben
